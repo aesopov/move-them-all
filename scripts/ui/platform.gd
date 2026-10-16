@@ -1,5 +1,5 @@
 extends Node
-## Optional Yandex adapter. Ordinary web/native builds have no platform bridge.
+## Optional platform adapter. Ordinary web/native builds have no platform bridge.
 var bridge: JavaScriptObject
 var _pause_callback: JavaScriptObject
 var _ready_sent := false
@@ -20,7 +20,8 @@ signal fullscreen_ad_finished
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	if not OS.has_feature("web"): return
-	bridge = JavaScriptBridge.get_interface("GodotYandexBridge")
+	bridge = JavaScriptBridge.get_interface("PairUpPlatform")
+	if bridge == null: bridge = JavaScriptBridge.get_interface("GodotYandexBridge")
 	if bridge == null: return
 	_pause_callback = JavaScriptBridge.create_callback(_platform_event)
 	bridge.setPauseResumeCallback(_pause_callback)
@@ -28,7 +29,7 @@ func _ready() -> void:
 
 func language() -> String:
 	if bridge == null: return ""
-	return str(JavaScriptBridge.eval("window.mergeYandexLanguage || 'en'"))
+	return str(JavaScriptBridge.eval("window.pairUpLanguage || window.mergeYandexLanguage || 'en'"))
 
 func menu_ready() -> void:
 	if bridge == null or _ready_sent: return

@@ -32,7 +32,7 @@ User-supplied Suno MP3s are copied unchanged from Downloads into `music/`:
 `Sound` owns one persistent music player. It shuffles all four songs on launch,
 advancing when each finishes. Every song plays once before reshuffling, and the
 first song of a new cycle never repeats the last song of the previous cycle.
-Changing levels or worlds does not interrupt playback. The welcome screen stops
+Changing levels or worlds does not interrupt the current song. The welcome screen stops
 music; returning to gameplay starts the current playlist entry again.
 The music defaults to enabled at 35% volume, with an additional 6 dB of headroom.
 Turning music off or setting volume to zero pauses the track; enabling it resumes
@@ -52,10 +52,23 @@ keeps music playing so the settings can be heard while adjusting them.
 Web exports put each track and its Godot import in a separate hashed `music_*`
 pack. Music downloads in the background, is cached using the existing asset-pack
 loader, yields to level downloads, and retries failures without blocking gameplay.
-Native/editor exports use the local imported files. The Yandex ZIP includes all four
+Native/editor exports use the local imported files. The Yandex ZIP includes all five
 music packs and remains self-contained.
 
 Validation: `godot --headless --path . --script tools/test_music.gd` covers track
 playlist rotation/continuity, independent preferences, toggling, platform/focus
 pauses, persistence, and first-gesture startup. `python3 tools/test_web_split.py`
 checks that music imports leave the bootstrap and are not decoded as textures.
+
+## Hidden Vivaldi gem
+
+Only the four original songs rotate automatically, including in level 4-1.
+A subtle “4” hint on the active board’s bottom-left cell (4, 11), using the designer's zero-based coordinates,
+plays Vivaldi's Winter, first movement, on demand. After it finishes, the normal
+playlist resumes. Entering/restarting a level also restores normal music.
+
+The original John Harrison / Robert Turizziani / Wichita State University
+Chamber Players Ogg recording is restored byte-for-byte, without normalization
+or extra gain. The ordinary volume setting and -6 dB output headroom apply.
+Recording license: CC BY-SA 4.0. Attribution and links appear in audio settings
+and the exported VIVALDI-LICENSE.txt. The recording is an on-demand music pack.

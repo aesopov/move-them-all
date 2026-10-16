@@ -79,6 +79,15 @@ func _ready() -> void:
 		view.move_child(view._decor, view.items_layer.get_index())
 		view._update_size()
 	view.set_board(board)
+	var level_path: String = App.editor_path if App.testing_from_editor else App.current_path
+	if level_path == Sound.WINTER_LEVEL:
+		# Coordinates match the designer's zero-based cell labels.
+		view.bonus_music_cell = Board.cell_of(4, 11)
+		view.bonus_music_requested.connect(func():
+			if not paused and not finished and not _awaiting_intro and not App._loading_level:
+				view.animate_bonus_music()
+				Sound.play_bonus_music())
+		view.pipe_layer.queue_redraw()
 	view.move_requested.connect(_on_move)
 
 	touch_controls = preload("res://scripts/game/touch_board_controls.gd").new()
@@ -128,7 +137,7 @@ func _begin_level() -> void:
 	if not _analytics_active:
 		_analytics_active = true
 		_track_level("level_started")
-	Sound.play_music(view.theme_data.key)
+	Sound.play_music(view.theme_data.key, App.editor_path if App.testing_from_editor else App.current_path)
 	_intro = null
 	_awaiting_intro = false
 	if _resumed:

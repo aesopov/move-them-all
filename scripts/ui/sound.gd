@@ -12,6 +12,7 @@ const CLIPS := {
 	"bomb": preload("res://assets/audio/bomb.wav"),
 	"complete": preload("res://assets/audio/complete.wav"),
 }
+const ICE_MUSIC := "res://assets/audio/music/vivaldi_winter.ogg"
 const AUDIO_CONFIG := "user://audio.cfg"
 const MUSIC := {
 	"rippling": "res://assets/audio/music/rippling_arpeggios.mp3",
@@ -21,9 +22,12 @@ const MUSIC := {
 }
 var presentation_busy := false
 var volume := 0.6
+var sfx_enabled := true
 var music_enabled := true
 var music_volume := 0.35
 var _music_player: AudioStreamPlayer
+const WINTER_LEVEL := "res://levels/world_04/level_01.json"
+var _bonus_active := false
 var _music_index := 0
 var _music_order: Array = []
 var _music_track := ""
@@ -48,6 +52,7 @@ func _ready() -> void:
 	var config := ConfigFile.new()
 	config.load(settings_path)
 	volume = clampf(float(config.get_value("sound", "volume", 0.6)), 0.0, 1.0)
+	sfx_enabled = bool(config.get_value("sound", "enabled", true))
 	music_enabled = bool(config.get_value("music", "enabled", true))
 	music_volume = clampf(float(config.get_value("music", "volume", 0.35)), 0.0, 1.0)
 	_music_player = AudioStreamPlayer.new()
@@ -66,8 +71,14 @@ func set_volume(value: float) -> void:
 		if volume == 0: player.stop()
 	_save_settings()
 
+func set_sfx_enabled(value: bool) -> void:
+	sfx_enabled = value
+	if not value:
+		for player in _players: player.stop()
+	_save_settings()
+
 func play(cue: String) -> void:
-	if volume <= 0 or _platform_paused or not CLIPS.has(cue) or not get_tree().root.has_focus(): return
+	if not sfx_enabled or volume <= 0 or _platform_paused or not CLIPS.has(cue) or not get_tree().root.has_focus(): return
 	var now := Time.get_ticks_msec()
 	# A simultaneous group clear should make one sound, not one per item.
 	if now - int(_last.get(cue, -1000)) < 90: return
@@ -83,6 +94,7 @@ func _save_settings() -> void:
 	var config := ConfigFile.new()
 	config.load(settings_path)
 	config.set_value("sound", "volume", volume)
+	config.set_value("sound", "enabled", sfx_enabled)
 	config.set_value("music", "enabled", music_enabled)
 	config.set_value("music", "volume", music_volume)
 	config.save(settings_path)
@@ -109,6 +121,7 @@ func set_platform_paused(value: bool) -> void:
 
 
 func stop_music() -> void:
+	_bonus_active = false
 	_music_request += 1
 	_requested_music = ""
 	_music_track = ""
@@ -121,9 +134,18 @@ func stop_music() -> void:
 	_apply_music_gain(0.0)
 
 
-func play_music(_theme := "") -> void:
-	# Scene/world requests leave the shared playlist uninterrupted.
-	var track: String = _music_order[_music_index]
+func play_music(_theme := "", _level_path := "") -> void:
+	_bonus_active = false
+	_play_current_music()
+
+
+func play_bonus_music() -> void:
+	_bonus_active = true
+	_play_current_music()
+
+
+func _play_current_music() -> void:
+	var track: String = "vivaldi_winter" if _bonus_active else _music_order[_music_index]
 	if track == _requested_music and (_music_loading or track == _music_track): return
 	_music_request += 1
 	var request := _music_request
@@ -131,7 +153,7 @@ func play_music(_theme := "") -> void:
 	_music_loading = true
 	var loader := LevelAssets.new()
 	add_child(loader)
-	var path: String = MUSIC[track]
+	var path: String = ICE_MUSIC if track == "vivaldi_winter" else MUSIC[track]
 	var loaded := await loader.ensure_theme("music_" + path.get_file().get_basename(), false, true)
 	loader.queue_free()
 	if request != _music_request: return # A scene change requested another track.
@@ -139,7 +161,7 @@ func play_music(_theme := "") -> void:
 	if not loaded:
 		# Music is optional: failed/cancelled downloads never block gameplay.
 		get_tree().create_timer(5.0).timeout.connect(func():
-			if request == _music_request: play_music())
+			if request == _music_request: _play_current_music())
 		return
 	while presentation_busy:
 		await get_tree().process_frame
@@ -151,7 +173,7 @@ func play_music(_theme := "") -> void:
 		await get_tree().process_frame
 	if request != _music_request: return
 	if ResourceLoader.load_threaded_get_status(path) != ResourceLoader.THREAD_LOAD_LOADED: return
-	var stream := ResourceLoader.load_threaded_get(path) as AudioStreamMP3
+	var stream := ResourceLoader.load_threaded_get(path) as AudioStream
 	if stream == null: return
 	_music_track = track
 	if _music_tween: _music_tween.kill()
@@ -165,7 +187,8 @@ func play_music(_theme := "") -> void:
 		_music_player.stop()
 		_music_started = false
 		_music_player.stream = stream
-		stream.loop = false
+		if stream is AudioStreamMP3 or stream is AudioStreamOggVorbis:
+			stream.loop = false
 		_apply_music_gain(0.0)
 		_sync_music_pause())
 	_music_tween.tween_method(_apply_music_gain, 0.0, 1.0, 0.8)
@@ -183,13 +206,19 @@ func _shuffle_music(previous := "") -> void:
 
 
 func _on_music_finished() -> void:
+	if _bonus_active:
+		_bonus_active = false
+		_music_started = false
+		_music_track = ""
+		_play_current_music()
+		return
 	var previous := _music_track
 	_music_started = false
 	_music_track = ""
 	_music_index += 1
 	if _music_index >= _music_order.size():
 		_shuffle_music(previous)
-	play_music()
+	_play_current_music()
 
 
 func _apply_music_gain(value: float) -> void:

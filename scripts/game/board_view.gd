@@ -5,6 +5,11 @@ extends Control
 ## In game mode it turns drags into move requests; in editor mode it reports
 ## cell presses/drags so the designer can paint.
 
+signal bonus_music_requested
+var bonus_music_cell := -1
+var _bonus_flash := 0.0
+var _bonus_tween: Tween
+
 signal move_requested(item: int, dir: int)
 signal cell_pressed(cell: int, button: int)
 signal cell_dragged(cell: int, button: int)
@@ -132,6 +137,9 @@ func _update_size() -> void:
 				var p := Board.to_xy(c)
 				lo = lo.min(p)
 				hi = hi.max(p)
+		if bonus_music_cell >= 0:
+			lo = lo.min(Board.to_xy(bonus_music_cell))
+			hi = hi.max(Board.to_xy(bonus_music_cell))
 		if _decor and _decor.fit_cells.has_area():
 			lo = lo.min(_decor.fit_cells.position)
 			hi = hi.max(_decor.fit_cells.end - Vector2i.ONE)
@@ -342,6 +350,10 @@ func _gui_input(event: InputEvent) -> void:
 				_mouse_btn = 0
 			accept_event()
 			return
+		if c == bonus_music_cell and c >= 0 and event.button_index == MOUSE_BUTTON_LEFT:
+			if event.pressed: bonus_music_requested.emit()
+			accept_event()
+			return
 		if event.button_index != MOUSE_BUTTON_LEFT:
 			return
 		if event.pressed:
@@ -375,6 +387,9 @@ func end_drag() -> void:
 ## one cell towards the pointer. Each step goes through the normal rules
 ## (gravity, matches...), so the item may fall or explode on the way.
 func tap_cell(c: int) -> void:
+	if c >= 0 and c == bonus_music_cell:
+		bonus_music_requested.emit()
+		return
 	if busy or c < 0 or board == null: return
 	if tap_item >= 0 and board.it_cell[tap_item] == c:
 		tap_item = -1
@@ -955,7 +970,36 @@ func _draw_teleport(c: int) -> void:
 	animated_layer.draw_arc(ctr, cell * 0.37, 0, TAU, 32, col.lightened(0.4), 2.0, true)
 
 
+func animate_bonus_music() -> void:
+	if _bonus_tween: _bonus_tween.kill()
+	_set_bonus_flash(1.0)
+	_bonus_tween = create_tween()
+	_bonus_tween.tween_method(_set_bonus_flash, 1.0, 0.0, 0.85)
+
+
+func _set_bonus_flash(value: float) -> void:
+	_bonus_flash = value
+	if is_instance_valid(pipe_layer): pipe_layer.queue_redraw()
+
+
 func _draw_overlay() -> void:
+	if bonus_music_cell >= 0 and not editor_mode:
+		var center := self.center(bonus_music_cell)
+		var font := ThemeDB.fallback_font
+		var pulse := sin(_bonus_flash * PI)
+		if _bonus_flash > 0:
+			var radius := cell * (0.32 + (1.0 - _bonus_flash) * 0.4)
+			pipe_layer.draw_circle(center, cell * 0.4, Color(0.5, 0.85, 1.0, _bonus_flash * 0.28))
+			pipe_layer.draw_arc(center, radius, 0, TAU, 48, Color(0.85, 0.95, 1.0, _bonus_flash), maxf(1.0, cell * 0.025), true)
+			for i in 6:
+				var direction := Vector2.from_angle(i * TAU / 6.0)
+				var point := center + direction * radius
+				pipe_layer.draw_line(point - direction * cell * 0.05, point + direction * cell * 0.05, Color(1.0, 0.85, 0.5, _bonus_flash), 2.0, true)
+		var font_size := maxi(14, int(cell * 0.45 * (1.0 + pulse * 0.35)))
+		var text_size := font.get_string_size("4", HORIZONTAL_ALIGNMENT_LEFT, -1, font_size)
+		var baseline := center + Vector2(-text_size.x * 0.5, (font.get_ascent(font_size) - font.get_descent(font_size)) * 0.5)
+		pipe_layer.draw_string_outline(font, baseline, "4", HORIZONTAL_ALIGNMENT_LEFT, -1, font_size, 2, Color("183d50"))
+		pipe_layer.draw_string(font, baseline, "4", HORIZONTAL_ALIGNMENT_LEFT, -1, font_size, Color("c8ecff"))
 	if board == null:
 		return
 	for c in Board.N:

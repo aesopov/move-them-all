@@ -94,6 +94,22 @@ func _run() -> void:
 			heard.append(sound._music_track)
 	check(heard.size() == sound.MUSIC.size(), "A shuffled cycle includes every song")
 
+	sound.play_music("ice", sound.WINTER_LEVEL)
+	check(sound._music_order.size() == 4 and not sound._music_order.has("vivaldi_winter"), "4-1 uses only four automatic songs")
+	sound.play_bonus_music()
+	await create_timer(1.8).timeout
+	check(sound._music_track == "vivaldi_winter" and sound._music_player.stream is AudioStreamOggVorbis, "Explicit button plays original Winter")
+	check(not sound._music_player.stream.loop, "Hidden gem plays once per click")
+	sound._music_player.seek(sound._music_player.stream.get_length() - 0.1)
+	await create_timer(1.5).timeout
+	check(sound._music_player.stream is AudioStreamMP3 and not sound._bonus_active, "After bonus the normal playlist resumes")
+	sound.play_bonus_music()
+	await create_timer(1.8).timeout
+	check(sound._music_track == "vivaldi_winter", "The gem can be played again on demand")
+	sound.play_music("ice", "res://levels/world_04/level_02.json")
+	await create_timer(1.8).timeout
+	check(sound._music_player.stream is AudioStreamMP3, "Leaving stops the bonus and restores ordinary songs")
+
 	sound.set_music_enabled(false)
 	sound.set_volume(0.55)
 	var restored = script.new()
