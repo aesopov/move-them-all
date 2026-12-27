@@ -32,7 +32,7 @@ func apply() -> void:
 	_update_title()
 
 func _update_title() -> void:
-	var title := tr("Pair Up")
+	var title := tr("Relic Twins")
 	get_window().title = title
 	if OS.has_feature("web"):
 		JavaScriptBridge.get_interface("document").title = title

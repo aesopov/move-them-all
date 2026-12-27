@@ -2,7 +2,7 @@ extends SceneTree
 ## Promotional framing of real campaign boards and legal Board.play animations.
 var ad_locale := "ru"
 const EN_COPY = {
-  "НАЙДИ ПАРУ": "PAIR UP",
+  "ПАРНЫЕ РЕЛИКВИИ": "RELIC TWINS",
   "Какой ход\nсделаешь ты?": "What is your\nnext move?",
   "Добавь\nогня!": "Turn up\nthe heat!",
   "Найди\nсвоё решение": "Find your\nown solution",
@@ -13,9 +13,9 @@ const EN_COPY = {
   "КРИСТАЛЬНЫЕ ПЕЩЕРЫ": "CRYSTAL CAVES",
   "ДВИГАЙ  •  СОЕДИНЯЙ  •  РЕШАЙ": "MOVE  •  MATCH  •  SOLVE",
   "ПОБЕЙ СВОЙ\nРЕКОРД!": "BEAT YOUR\nBEST SCORE!",
-  "Найди пару": "Pair Up",
+  "Парные реликвии": "Relic Twins",
   "ИГРАЙ В ЯНДЕКС ИГРАХ": "PLAY ON YANDEX GAMES",
-  "НАЙДИ ПАРУ  /  ВЫЗОВ ПРИНЯТ": "PAIR UP  /  CHALLENGE ACCEPTED",
+  "ПАРНЫЕ РЕЛИКВИИ  /  ВЫЗОВ ПРИНЯТ": "RELIC TWINS  /  CHALLENGE ACCEPTED",
   "ВЫГЛЯДИТ\nПРОСТО?": "LOOKS\nEASY?",
   "СДЕЛАЙ\nПЕРВЫЙ ХОД": "MAKE YOUR\nFIRST MOVE",
   "ИЩИ\nНОВЫЙ ПУТЬ": "FIND A\nNEW PATH",
@@ -33,7 +33,7 @@ const EN_COPY = {
   "в Яндекс Играх": "on Yandex Games"
 }
 const TR_COPY = {
-  "НАЙДИ ПАРУ": "EŞİNİ BUL",
+  "ПАРНЫЕ РЕЛИКВИИ": "RELIC TWINS",
   "Какой ход\nсделаешь ты?": "Sıradaki hamlen\nne olacak?",
   "Добавь\nогня!": "Ateşi\nyükselt!",
   "Найди\nсвоё решение": "Kendi çözümünü\nbul",
@@ -44,9 +44,9 @@ const TR_COPY = {
   "КРИСТАЛЬНЫЕ ПЕЩЕРЫ": "KRİSTAL MAĞARALAR",
   "ДВИГАЙ  •  СОЕДИНЯЙ  •  РЕШАЙ": "TAŞI  •  EŞLEŞTİR  •  ÇÖZ",
   "ПОБЕЙ СВОЙ\nРЕКОРД!": "KENDİ REKORUNU\nKIR!",
-  "Найди пару": "Eşini Bul",
+  "Парные реликвии": "Relic Twins",
   "ИГРАЙ В ЯНДЕКС ИГРАХ": "YANDEX GAMES’TE OYNA",
-  "НАЙДИ ПАРУ  /  ВЫЗОВ ПРИНЯТ": "EŞİNİ BUL  /  MEYDAN OKU",
+  "ПАРНЫЕ РЕЛИКВИИ  /  ВЫЗОВ ПРИНЯТ": "RELIC TWINS  /  MEYDAN OKU",
   "ВЫГЛЯДИТ\nПРОСТО?": "KOLAY MI\nGÖRÜNÜYOR?",
   "СДЕЛАЙ\nПЕРВЫЙ ХОД": "İLK HAMLEYİ\nYAP",
   "ИЩИ\nНОВЫЙ ПУТЬ": "YENİ BİR\nYOL BUL",
@@ -64,7 +64,7 @@ const TR_COPY = {
   "в Яндекс Играх": "Yandex Games’te"
 }
 const PT_COPY = {
-  "НАЙДИ ПАРУ": "ENCONTRE O PAR",
+  "ПАРНЫЕ РЕЛИКВИИ": "RELIC TWINS",
   "Какой ход\nсделаешь ты?": "Qual é a sua\npróxima jogada?",
   "Добавь\nогня!": "Aumente\no calor!",
   "Найди\nсвоё решение": "Encontre\nsua solução",
@@ -75,9 +75,9 @@ const PT_COPY = {
   "КРИСТАЛЬНЫЕ ПЕЩЕРЫ": "CAVERNAS DE CRISTAL",
   "ДВИГАЙ  •  СОЕДИНЯЙ  •  РЕШАЙ": "MOVA  •  COMBINE  •  RESOLVA",
   "ПОБЕЙ СВОЙ\nРЕКОРД!": "BATA SEU\nRECORDE!",
-  "Найди пару": "Encontre o Par",
+  "Парные реликвии": "Relic Twins",
   "ИГРАЙ В ЯНДЕКС ИГРАХ": "JOGUE NO YANDEX GAMES",
-  "НАЙДИ ПАРУ  /  ВЫЗОВ ПРИНЯТ": "ENCONTRE O PAR / DESAFIE-SE",
+  "ПАРНЫЕ РЕЛИКВИИ  /  ВЫЗОВ ПРИНЯТ": "RELIC TWINS / DESAFIE-SE",
   "ВЫГЛЯДИТ\nПРОСТО?": "PARECE\nFÁCIL?",
   "СДЕЛАЙ\nПЕРВЫЙ ХОД": "FAÇA SUA\nPRIMEIRA JOGADA",
   "ИЩИ\nНОВЫЙ ПУТЬ": "ACHE UM\nNOVO CAMINHO",
@@ -95,7 +95,7 @@ const PT_COPY = {
   "в Яндекс Играх": "no Yandex Games"
 }
 const ES_COPY = {
-  "НАЙДИ ПАРУ": "PAIR UP",
+  "ПАРНЫЕ РЕЛИКВИИ": "RELIC TWINS",
   "Какой ход\nсделаешь ты?": "¿Cuál será tu\npróximo movimiento?",
   "Добавь\nогня!": "¡Sube la\ntemperatura!",
   "Найди\nсвоё решение": "Encuentra\ntu solución",
@@ -106,9 +106,9 @@ const ES_COPY = {
   "КРИСТАЛЬНЫЕ ПЕЩЕРЫ": "CUEVAS DE CRISTAL",
   "ДВИГАЙ  •  СОЕДИНЯЙ  •  РЕШАЙ": "MUEVE  •  COMBINA  •  RESUELVE",
   "ПОБЕЙ СВОЙ\nРЕКОРД!": "¡SUPERA TU\nRÉCORD!",
-  "Найди пару": "Pair Up",
+  "Парные реликвии": "Relic Twins",
   "ИГРАЙ В ЯНДЕКС ИГРАХ": "JUEGA EN YANDEX GAMES",
-  "НАЙДИ ПАРУ  /  ВЫЗОВ ПРИНЯТ": "PAIR UP / ACEPTA EL RETO",
+  "ПАРНЫЕ РЕЛИКВИИ  /  ВЫЗОВ ПРИНЯТ": "RELIC TWINS / ACEPTA EL RETO",
   "ВЫГЛЯДИТ\nПРОСТО?": "¿PARECE\nFÁCIL?",
   "СДЕЛАЙ\nПЕРВЫЙ ХОД": "HAZ TU PRIMER\nMOVIMIENTO",
   "ИЩИ\nНОВЫЙ ПУТЬ": "BUSCA UN\nNUEVO CAMINO",
@@ -126,7 +126,7 @@ const ES_COPY = {
   "в Яндекс Играх": "en Yandex Games"
 }
 const DE_COPY = {
-  "НАЙДИ ПАРУ": "PAIR UP",
+  "ПАРНЫЕ РЕЛИКВИИ": "RELIC TWINS",
   "Какой ход\nсделаешь ты?": "Was ist dein\nnächster Zug?",
   "Добавь\nогня!": "Jetzt wird\nes heiß!",
   "Найди\nсвоё решение": "Finde deinen\neigenen Weg",
@@ -137,9 +137,9 @@ const DE_COPY = {
   "КРИСТАЛЬНЫЕ ПЕЩЕРЫ": "KRISTALLHÖHLEN",
   "ДВИГАЙ  •  СОЕДИНЯЙ  •  РЕШАЙ": "BEWEGEN  •  PAAREN  •  LÖSEN",
   "ПОБЕЙ СВОЙ\nРЕКОРД!": "KNACKE DEINEN\nREKORD!",
-  "Найди пару": "Pair Up",
+  "Парные реликвии": "Relic Twins",
   "ИГРАЙ В ЯНДЕКС ИГРАХ": "AUF YANDEX GAMES SPIELEN",
-  "НАЙДИ ПАРУ  /  ВЫЗОВ ПРИНЯТ": "PAIR UP / NIMM DIE CHALLENGE AN",
+  "ПАРНЫЕ РЕЛИКВИИ  /  ВЫЗОВ ПРИНЯТ": "RELIC TWINS / NIMM DIE CHALLENGE AN",
   "ВЫГЛЯДИТ\nПРОСТО?": "SIEHT\nLEICHT AUS?",
   "СДЕЛАЙ\nПЕРВЫЙ ХОД": "MACH DEN\nERSTEN ZUG",
   "ИЩИ\nНОВЫЙ ПУТЬ": "FINDE EINEN\nNEUEN WEG",
@@ -157,7 +157,7 @@ const DE_COPY = {
   "в Яндекс Играх": "auf Yandex Games"
 }
 const FR_COPY = {
-  "НАЙДИ ПАРУ": "PAIR UP",
+  "ПАРНЫЕ РЕЛИКВИИ": "RELIC TWINS",
   "Какой ход\nсделаешь ты?": "Quel sera ton\nprochain coup ?",
   "Добавь\nогня!": "Fais monter\nla température !",
   "Найди\nсвоё решение": "Trouve\nta solution",
@@ -168,9 +168,9 @@ const FR_COPY = {
   "КРИСТАЛЬНЫЕ ПЕЩЕРЫ": "GROTTES DE CRISTAL",
   "ДВИГАЙ  •  СОЕДИНЯЙ  •  РЕШАЙ": "DÉPLACE  •  ASSOCIE  •  RÉSOUS",
   "ПОБЕЙ СВОЙ\nРЕКОРД!": "BATS TON\nRECORD !",
-  "Найди пару": "Pair Up",
+  "Парные реликвии": "Relic Twins",
   "ИГРАЙ В ЯНДЕКС ИГРАХ": "JOUE SUR YANDEX GAMES",
-  "НАЙДИ ПАРУ  /  ВЫЗОВ ПРИНЯТ": "PAIR UP / RELÈVE LE DÉFI",
+  "ПАРНЫЕ РЕЛИКВИИ  /  ВЫЗОВ ПРИНЯТ": "RELIC TWINS / RELÈVE LE DÉFI",
   "ВЫГЛЯДИТ\nПРОСТО?": "ÇA SEMBLE\nFACILE ?",
   "СДЕЛАЙ\nПЕРВЫЙ ХОД": "JOUE TON\nPREMIER COUP",
   "ИЩИ\nНОВЫЙ ПУТЬ": "TROUVE UN\nNOUVEAU CHEMIN",
@@ -255,7 +255,7 @@ func setup_shot(index: int) -> void:
 	tint.size = stage.size
 	tint.color = Color(0.015,0.025,0.055,0.32)
 	stage.add_child(tint)
-	text_label("НАЙДИ ПАРУ", 65, 26, shots[index][3])
+	text_label("ПАРНЫЕ РЕЛИКВИИ", 65, 26, shots[index][3])
 	var title := text_label(shots[index][2], 135, 49)
 	title.modulate.a = 0
 	stage.create_tween().tween_property(title, "modulate:a", 1.0, 0.18)
@@ -293,13 +293,13 @@ func ending() -> void:
 	stage.add_child(tint)
 	text_label("ПОБЕЙ СВОЙ\nРЕКОРД!", 165, 58, Color("ffeb9c"))
 	var cover := TextureRect.new()
-	cover.texture = load("res://publishing/yandex/cover-%s-800x470.png" % ("en" if ad_locale in ["es", "de", "fr"] else ad_locale))
+	cover.texture = ImageTexture.create_from_image(Image.load_from_file("res://publishing/yandex/cover-800x470.png"))
 	cover.position = Vector2(30,425)
 	cover.size = Vector2(660,388)
 	cover.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	cover.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	stage.add_child(cover)
-	text_label("Найди пару", 875, 45)
+	text_label("Парные реликвии", 875, 45)
 	var pill := Panel.new()
 	pill.position = Vector2(60, 980)
 	pill.size = Vector2(600, 90)

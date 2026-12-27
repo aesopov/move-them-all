@@ -43,7 +43,7 @@ func setup_shot(index: int) -> void:
 	var theme := WorldTheme.for_level(shots[index][0] - 1, selections[index])
 	background(theme)
 	var accent: Color = shots[index][3]
-	text_label("НАЙДИ ПАРУ  /  ВЫЗОВ ПРИНЯТ", 58, 21, accent)
+	text_label("ПАРНЫЕ РЕЛИКВИИ  /  ВЫЗОВ ПРИНЯТ", 58, 21, accent)
 	text_label("0%d" % (index + 1), 118, 95, accent)
 	var title := text_label(shots[index][2], 256, 47)
 	title.position.x = 35
@@ -72,7 +72,7 @@ func setup_shot(index: int) -> void:
 func ending() -> void:
 	stage.free()
 	background(WorldTheme.get_palette("sky"))
-	text_label("НАЙДИ ПАРУ", 80, 28, Color("a7dfff"))
+	text_label("ПАРНЫЕ РЕЛИКВИИ", 80, 28, Color("a7dfff"))
 	text_label("ТВОЙ ХОД.", 200, 59)
 	text_label("Сможешь решить?", 300, 33)
 	var panel := Panel.new()
@@ -88,7 +88,7 @@ func ending() -> void:
 	cta.add_theme_constant_override("outline_size", 0)
 	text_label("в Яндекс Играх", 545, 27)
 	var cover := TextureRect.new()
-	cover.texture = load("res://publishing/yandex/cover-%s-800x470.png" % ("en" if ad_locale in ["es", "de", "fr"] else ad_locale))
+	cover.texture = ImageTexture.create_from_image(Image.load_from_file("res://publishing/yandex/cover-800x470.png"))
 	cover.position = Vector2(615,170)
 	cover.size = Vector2(620,365)
 	cover.expand_mode = TextureRect.EXPAND_IGNORE_SIZE

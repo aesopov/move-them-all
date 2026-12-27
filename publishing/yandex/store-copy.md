@@ -1,20 +1,18 @@
-# Материалы для карточки Merge Them All
-
-Игра переведена на: русский, английский, испанский, португальский (Бразилия), французский, немецкий.
+# Материалы для карточки Relic Twins
 
 ## ru
 
-### Название (10 символов)
+### Название (15 символов)
 
-Найди пару
+Парные реликвии
 
-### Описание для SEO (143 символов)
+### Описание для SEO (148 символов)
 
-«Найди пару» — логическая головоломка с фигурами, порталами и препятствиями. Исследуйте красочные миры, решайте задачи и улучшайте свой рекорд!
+«Парные реликвии» — логическая головоломка с фигурами, порталами и препятствиями. Исследуйте красочные миры, решайте задачи и улучшайте свой рекорд!
 
-### Об игре (691 символов)
+### Об игре (696 символов)
 
-Один продуманный ход может изменить всё поле. В игре «Найди пару» перемещайте одинаковые фигуры друг к другу и убирайте целевые предметы, чтобы пройти уровень.
+Один продуманный ход может изменить всё поле. В игре «Парные реликвии» перемещайте одинаковые фигуры друг к другу и убирайте целевые предметы, чтобы пройти уровень.
 
 Исследуйте красочные миры: от пустынных храмов и ледяных порталов до вулканов и небесных островов. Используйте трубы, телепорты, ключи, замки и бомбы. Учитывайте гравитацию и продумывайте, как каждый ход изменит поле.
 
@@ -36,122 +34,192 @@
 
 ## en
 
-### Название (14 символов)
+### Название (11 символов)
 
-Merge Them All
+Relic Twins
 
-### Описание для SEO (137 символов)
+### Описание для SEO (149 символов)
 
-A logic puzzle with matching pieces, pipes and teleporters. Plan your moves, navigate obstacles and discover the solution to every board!
+Play Relic Twins, a logic puzzle with matching pieces, portals and clever obstacles. Explore colorful worlds, solve puzzles and beat your best score!
 
-### Об игре (516 символов)
+### Об игре (574 символов)
 
-Matching pieces, unexpected obstacles and one clever move that changes everything. Clear the target pieces by combining matching pairs and making the most of each board.
+One clever move can change the whole board. In Relic Twins, slide matching pieces together and clear the targets to solve each puzzle.
 
-Explore 105 levels, from compact puzzles to intricate arrangements of pipes, teleporters, keys, locks and bombs. Watch gravity: some objects fall while others rise. Discover different worlds and improve your scores.
+Explore colorful worlds, from desert temples and frozen portals to volcanoes and islands in the sky. Use pipes, teleporters, keys, locks and bombs, and watch how gravity changes your next move.
 
-Undo, restart and an optional zoom mode help you tackle tricky boards. Play in portrait or landscape on screens large and small.
+Earn bonus points for spare moves and time. Replay levels to improve your personal best, try a different approach with Undo, or restart when you need a fresh look. Play in portrait or landscape, with optional zoom controls for smaller screens.
 
-### Как играть (462 символов)
+### Короткое описание (60 символов)
 
-Clear all target pieces. The level goals show their types and counts. Drag objects horizontally or vertically, combine matching pieces, unlock locks with matching keys and use pipes and teleporters. Watch falling objects and hazardous tiles.
+Match pieces, master tricky boards and beat your best score!
 
-On a phone, enable zoom controls to pinch and pan the board. Tap a piece, then a destination in the same row or column.
+### Как играть (504 символов)
 
-Undo a move or restart whenever you need another approach. Spare moves and time earn bonus points.
+Clear all target pieces. The level goals show which types to remove and how many remain.
+
+Drag a movable piece horizontally or vertically to bring matching pieces together. Use pipes and teleporters, match keys to locks, and plan around gravity and hazardous tiles.
+
+On mobile, enable zoom mode to pinch and pan. Tap a piece, then tap a destination in the same row or column.
+
+Use Undo or Restart to try another approach. Finish with spare moves and time to earn bonus points and improve your best score.
 
 ## es
 
-### Название (14 символов)
+### Название (11 символов)
 
-Merge Them All
-
-### Описание для SEO (144 символов)
-
-Un puzle de lógica con piezas, tuberías y teletransportadores. Planea tus movimientos, supera obstáculos y descubre la solución de cada tablero.
-
-### Об игре (463 символов)
-
-Piezas iguales, obstáculos inesperados y un movimiento que lo cambia todo. Elimina las piezas objetivo combinando parejas iguales y aprovechando cada tablero.
-
-Explora 105 niveles con tuberías, teletransportadores, llaves, candados y bombas. Ten en cuenta la gravedad: algunos objetos caen y otros suben. Descubre distintos mundos y mejora tus puntuaciones.
-
-Puedes deshacer movimientos, reiniciar y ampliar el tablero. Juega en orientación vertical u horizontal.
-
-### Как играть (533 символов)
-
-Elimina todas las piezas objetivo. Sus tipos y cantidades aparecen en los objetivos del nivel. Arrastra los objetos en horizontal o vertical. Combina piezas iguales, abre candados con sus llaves y utiliza tuberías y teletransportadores. Ten cuidado con los objetos que caen y las casillas peligrosas.
-
-En el móvil, activa el zoom para ampliar y desplazar el tablero. Toca una pieza y después un destino en su misma fila o columna. Deshaz movimientos o reinicia si lo necesitas. Los movimientos y el tiempo restantes dan puntos extra.
-
-## pt_BR
-
-### Название (14 символов)
-
-Merge Them All
+Relic Twins
 
 ### Описание для SEO (142 символов)
 
-Um quebra-cabeça de lógica com peças, tubos e teletransportes. Planeje suas jogadas, supere obstáculos e descubra a solução de cada tabuleiro!
+Combina piezas, usa portales y explora mundos de colores en Relic Twins. Resuelve puzles de lógica, planea tus movimientos y supera tu récord.
 
-### Об игре (457 символов)
+### Об игре (617 символов)
 
-Peças iguais, obstáculos inesperados e uma jogada capaz de mudar tudo. Elimine as peças-alvo combinando pares iguais e aproveitando as características do tabuleiro.
+Un movimiento puede cambiar todo el tablero. En Relic Twins, desliza piezas iguales para combinarlas y elimina los objetivos de cada puzle.
 
-Explore 105 fases com tubos, teletransportes, chaves, cadeados e bombas. Observe a gravidade: alguns objetos caem, outros sobem. Descubra mundos diferentes e melhore suas pontuações.
+Explora mundos de colores, desde templos del desierto y portales helados hasta volcanes e islas en el cielo. Usa tuberías, teletransportadores, llaves, candados y bombas. Ten en cuenta cómo afecta la gravedad a tu próximo movimiento.
 
-Desfaça jogadas, reinicie e amplie o tabuleiro quando precisar. Jogue na orientação vertical ou horizontal.
+Gana puntos extra con los movimientos y el tiempo restantes. Repite niveles para mejorar tu récord, usa Deshacer para probar otro camino o reinicia para empezar de nuevo. Juega en vertical u horizontal y activa el zoom en pantallas pequeñas.
 
-### Как играть (515 символов)
+### Короткое описание (58 символов)
 
-Elimine todas as peças-alvo. Os objetivos da fase mostram seus tipos e quantidades. Arraste objetos na horizontal ou vertical, combine peças iguais, abra cadeados com as chaves correspondentes e use tubos e teletransportes. Cuidado com objetos em queda e casas perigosas.
+Combina piezas, resuelve puzles y supera tu propio récord.
 
-No celular, ative o zoom para ampliar e deslocar o tabuleiro. Toque em uma peça e depois em um destino na mesma linha ou coluna. Desfaça uma jogada ou reinicie para tentar outra estratégia. O tempo e as jogadas restantes rendem pontos extras.
+### Как играть (628 символов)
+
+Elimina todas las piezas objetivo. Los objetivos del nivel indican qué tipos debes quitar y cuántas piezas quedan.
+
+Arrastra una pieza móvil en horizontal o vertical para unirla con piezas iguales. Usa tuberías y teletransportadores, combina llaves con candados y planea tus movimientos teniendo en cuenta la gravedad y las casillas peligrosas.
+
+En el móvil, activa el zoom para ampliar con dos dedos y desplazar el tablero. Toca una pieza y luego un destino en la misma fila o columna.
+
+Usa Deshacer o Reiniciar para probar otra estrategia. Termina con tiempo y movimientos de sobra para ganar puntos extra y mejorar tu récord.
+
+## pt
+
+### Название (11 символов)
+
+Relic Twins
+
+### Описание для SEO (138 символов)
+
+Combine peças, use portais e explore mundos coloridos em Relic Twins. Resolva desafios de lógica, planeje suas jogadas e bata seu recorde!
+
+### Об игре (570 символов)
+
+Uma jogada pode mudar todo o tabuleiro. Em Relic Twins, deslize peças iguais para combiná-las e elimine os alvos de cada quebra-cabeça.
+
+Explore mundos coloridos, de templos no deserto e portais de gelo a vulcões e ilhas no céu. Use tubos, teletransportes, chaves, cadeados e bombas. Observe como a gravidade afeta sua próxima jogada.
+
+Ganhe pontos extras com o tempo e as jogadas restantes. Repita as fases para melhorar seu recorde, use Desfazer para tentar outro caminho ou reinicie para começar de novo. Jogue na vertical ou horizontal e use o zoom em telas menores.
+
+### Короткое описание (59 символов)
+
+Combine peças, resolva desafios e bata seu próprio recorde!
+
+### Как играть (605 символов)
+
+Elimine todas as peças-alvo. Os objetivos da fase mostram quais tipos remover e quantas peças restam.
+
+Arraste uma peça móvel na horizontal ou vertical para combiná-la com peças iguais. Use tubos e teletransportes, combine chaves com cadeados e planeje suas jogadas levando em conta a gravidade e as casas perigosas.
+
+No celular, ative o zoom para ampliar com dois dedos e deslocar o tabuleiro. Toque em uma peça e depois em um destino na mesma linha ou coluna.
+
+Use Desfazer ou Reiniciar para tentar outra estratégia. Termine com tempo e jogadas de sobra para ganhar pontos extras e melhorar seu recorde.
 
 ## fr
 
-### Название (14 символов)
+### Название (11 символов)
 
-Merge Them All
+Relic Twins
 
-### Описание для SEO (146 символов)
+### Описание для SEO (147 символов)
 
-Un casse-tête avec des pièces à associer, des tuyaux et des téléporteurs. Préparez vos coups, contournez les obstacles et résolvez chaque niveau !
+Associe les pièces, utilise les portails et explore des mondes colorés dans Relic Twins. Résous les énigmes, prépare tes coups et bats ton record !
 
-### Об игре (463 символов)
+### Об игре (630 символов)
 
-Des pièces identiques, des obstacles inattendus et un seul mouvement qui change tout. Éliminez les pièces cibles en associant les bonnes paires et en exploitant chaque plateau.
+Un seul coup peut changer tout le plateau. Dans Relic Twins, fais glisser les pièces identiques pour les associer et élimine les cibles de chaque énigme.
 
-Découvrez 105 niveaux avec tuyaux, téléporteurs, clés, cadenas et bombes. Attention à la gravité : certains objets tombent, d’autres montent. Explorez différents mondes et améliorez vos scores.
+Explore des mondes colorés, des temples du désert aux portails gelés, en passant par les volcans et les îles célestes. Utilise les tuyaux, téléporteurs, clés, cadenas et bombes. Anticipe les effets de la gravité sur ton prochain coup.
 
-Annulez un coup, recommencez ou agrandissez le plateau. Jouez en mode portrait ou paysage.
+Les coups et le temps restants rapportent des points bonus. Rejoue les niveaux pour améliorer ton record, annule un coup pour essayer un autre chemin ou recommence. Joue en mode portrait ou paysage et utilise le zoom sur les petits écrans.
 
-### Как играть (568 символов)
+### Короткое описание (59 символов)
 
-Éliminez toutes les pièces cibles. Les objectifs indiquent leurs types et leurs quantités. Faites glisser les objets horizontalement ou verticalement. Associez les pièces identiques, ouvrez les cadenas avec les bonnes clés et utilisez les tuyaux et téléporteurs. Surveillez les objets qui tombent et les cases dangereuses.
+Associe les pièces, résous les énigmes et bats ton record !
 
-Sur téléphone, activez le zoom pour agrandir et déplacer le plateau. Touchez une pièce, puis une destination sur la même ligne ou colonne. Annulez un coup ou recommencez si nécessaire. Les coups et le temps restants rapportent des points bonus.
+### Как играть (664 символов)
+
+Élimine toutes les pièces cibles. Les objectifs du niveau indiquent les types de pièces à retirer et combien il en reste.
+
+Fais glisser une pièce mobile horizontalement ou verticalement pour l’associer à des pièces identiques. Utilise les tuyaux et téléporteurs, associe les clés aux cadenas et tiens compte de la gravité et des cases dangereuses.
+
+Sur mobile, active le zoom pour agrandir le plateau avec deux doigts et le déplacer. Touche une pièce, puis une destination sur la même ligne ou colonne.
+
+Annule un coup ou recommence pour essayer une autre stratégie. Termine avec du temps et des coups restants pour gagner des points bonus et améliorer ton record.
 
 ## de
 
-### Название (14 символов)
+### Название (11 символов)
 
-Merge Them All
+Relic Twins
 
-### Описание для SEO (144 символов)
+### Описание для SEO (143 символов)
 
-Ein Logikrätsel mit passenden Figuren, Röhren und Teleportern. Plane deine Züge, überwinde Hindernisse und finde die Lösung für jedes Spielfeld!
+Kombiniere gleiche Spielsteine, nutze Portale und entdecke bunte Welten in Relic Twins. Löse knifflige Rätsel und knacke deinen eigenen Rekord!
 
-### Об игре (509 символов)
+### Об игре (597 символов)
 
-Gleiche Figuren, überraschende Hindernisse und ein kluger Zug, der alles verändert. Entferne die Zielfiguren, indem du passende Paare verbindest und die Besonderheiten des Spielfelds nutzt.
+Ein Zug kann das ganze Spielfeld verändern. Schiebe in Relic Twins gleiche Spielsteine zusammen und entferne alle Zielsteine, um jedes Rätsel zu lösen.
 
-Entdecke 105 Level mit Röhren, Teleportern, Schlüsseln, Schlössern und Bomben. Beachte die Schwerkraft: Manche Objekte fallen, andere steigen auf. Erkunde verschiedene Welten und verbessere deine Punktzahlen.
+Entdecke bunte Welten: Wüstentempel, Eisportale, Vulkane und schwebende Inseln. Nutze Rohre, Teleporter, Schlüssel, Schlösser und Bomben. Überlege, wie die Schwerkraft deinen nächsten Zug beeinflusst.
 
-Du kannst Züge rückgängig machen, neu starten und das Spielfeld vergrößern. Spiele im Hoch- oder Querformat.
+Übrige Züge und Zeit bringen Bonuspunkte. Spiele Level erneut, um deinen Rekord zu verbessern. Mache Züge rückgängig oder starte neu, um einen anderen Weg zu finden. Spiele im Hoch- oder Querformat und nutze den Zoom auf kleinen Bildschirmen.
 
-### Как играть (521 символов)
+### Короткое описание (61 символов)
 
-Entferne alle Zielfiguren. Die Levelziele zeigen ihre Arten und Anzahlen. Ziehe Objekte waagerecht oder senkrecht, verbinde gleiche Figuren, öffne Schlösser mit passenden Schlüsseln und nutze Röhren und Teleporter. Achte auf fallende Objekte und gefährliche Felder.
+Kombiniere Spielsteine, löse Rätsel und knacke deinen Rekord!
 
-Aktiviere auf dem Handy die Zoomsteuerung, um das Spielfeld zu vergrößern und zu verschieben. Tippe auf eine Figur und dann auf ein Ziel in derselben Zeile oder Spalte. Mache einen Zug rückgängig oder starte neu. Übrige Züge und Zeit bringen Bonuspunkte.
+### Как играть (673 символов)
+
+Entferne alle Zielsteine. Die Levelziele zeigen, welche Arten du entfernen musst und wie viele Steine noch übrig sind.
+
+Ziehe einen beweglichen Stein waagerecht oder senkrecht, um ihn mit gleichen Steinen zu verbinden. Nutze Rohre und Teleporter, kombiniere Schlüssel mit passenden Schlössern und achte auf Schwerkraft und gefährliche Felder.
+
+Aktiviere auf dem Handy den Zoom, um das Spielfeld mit zwei Fingern zu vergrößern und zu verschieben. Tippe auf einen Stein und dann auf ein Ziel in derselben Zeile oder Spalte.
+
+Mache einen Zug rückgängig oder starte neu, um eine andere Strategie auszuprobieren. Übrige Züge und Zeit bringen Bonuspunkte für deinen neuen Rekord.
+
+## tr
+
+### Название (11 символов)
+
+Relic Twins
+
+### Описание для SEO (136 символов)
+
+Relic Twins ile eşleşen taşları birleştir, portalları kullan ve renkli dünyaları keşfet. Zorlu bulmacaları çöz, kendi puan rekorunu kır!
+
+### Об игре (606 символов)
+
+Tek bir hamle tüm tahtayı değiştirebilir. Relic Twins’da aynı türdeki taşları kaydırıp birleştir ve hedefleri temizleyerek bulmacaları çöz.
+
+Çöl tapınaklarından buzlu portallara, yanardağlardan gökyüzündeki adalara kadar renkli dünyaları keşfet. Boruları, ışınlayıcıları, anahtarları, kilitleri ve bombaları kullan. Yerçekiminin bir sonraki hamleni nasıl etkileyeceğini düşün.
+
+Artan hamle ve süreyle bonus puan kazan. Kendi rekorunu geliştirmek için bölümleri yeniden oyna. Geri Al ile farklı bir yol dene veya bölüme baştan başla. Dikey ya da yatay oyna; küçük ekranlarda yakınlaştırma seçeneğini kullan.
+
+### Короткое описание (62 символов)
+
+Taşları eşleştir, zorlu bulmacaları çöz ve kendi rekorunu kır!
+
+### Как играть (588 символов)
+
+Tüm hedef taşları temizle. Bölüm hedefleri, hangi taş türlerinden kaç tane kaldığını gösterir.
+
+Hareket edebilen bir taşı yatay veya dikey sürükleyerek aynı türdeki taşlarla birleştir. Boruları ve ışınlayıcıları kullan, anahtarları kilitlerle eşleştir. Yerçekimini ve tehlikeli kareleri hesaba kat.
+
+Mobilde yakınlaştırma modunu açarak iki parmakla yakınlaştırabilir ve görünümü kaydırabilirsin. Bir taşa, ardından aynı satır veya sütundaki hedef konuma dokun.
+
+Farklı bir çözüm için Geri Al veya Yeniden Başlat’ı kullan. Hamle ve süre artırarak bonus puan kazan, kendi rekorunu geliştir.

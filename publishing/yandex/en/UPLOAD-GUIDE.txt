@@ -1,4 +1,4 @@
-ENGLISH YANDEX LISTING — Pair Up
+ENGLISH YANDEX LISTING — Relic Twins
 
 Text fields:
 Название: title.txt
@@ -9,7 +9,7 @@ Text fields:
 
 Media:
 Иконка: icon-512.png (same text-free icon as Russian; reuse is fine)
-Обложка: cover-800x470.png (English title)
+Обложка: cover-800x470.png (text-free)
 Вертикальное видео: gameplay-portrait.mp4
 Горизонтальное видео: gameplay-landscape.mp4
 Десктопные / Альбомная: screenshot-landscape-01.png through -04.png

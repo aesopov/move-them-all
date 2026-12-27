@@ -1,4 +1,4 @@
-Tek bir hamle tüm tahtayı değiştirebilir. Eşini Bul’da aynı türdeki taşları kaydırıp birleştir ve hedefleri temizleyerek bulmacaları çöz.
+Tek bir hamle tüm tahtayı değiştirebilir. Relic Twins’da aynı türdeki taşları kaydırıp birleştir ve hedefleri temizleyerek bulmacaları çöz.
 
 Çöl tapınaklarından buzlu portallara, yanardağlardan gökyüzündeki adalara kadar renkli dünyaları keşfet. Boruları, ışınlayıcıları, anahtarları, kilitleri ve bombaları kullan. Yerçekiminin bir sonraki hamleni nasıl etkileyeceğini düşün.
 

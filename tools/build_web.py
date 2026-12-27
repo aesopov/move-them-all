@@ -102,7 +102,7 @@ def main():
         run('--script', 'tools/pack_web_assets.gd', '--', stage / 'plan.json')
         # Godot's loader uses this for startup download progress.
         html = output / 'index.html'
-        body = html.read_text().replace("<title>Merge Them All</title>", "<title>Pair Up</title>")
+        body = html.read_text().replace("<title>Merge Them All</title>", "<title>Relic Twins</title>")
         body, changed = re.subn(r'("index\.pck"\s*:\s*)\d+', lambda m: m[1] + str((output / 'index.pck').stat().st_size), body)
         if changed != 1:
             raise ValueError('Cannot update bootstrap size in exported HTML')

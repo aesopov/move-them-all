@@ -76,7 +76,7 @@ by Yandex and intentionally is not included in the ZIP.
 
 ## Updating the displayed name manually
 
-Keep `project.godot` config/name as the internal project identifier to preserve the existing native save directory. Change the Title label in `scenes/welcome.tscn` and the corresponding row in `localization/messages.csv`. Current key: `Pair Up`, English: `Pair Up`, Russian: `Найди пару`, Turkish: `Eşini Bul`; other supported locales use `Pair Up` until a localized name is chosen. `scripts/ui/locale.gd` applies the localized window/browser title. `tools/build_web.py` sets the initial HTML title. Then run the build command above and upload the new ZIP. Turkish includes a complete in-game catalog and localized cover.
+Keep `project.godot` config/name as the internal project identifier to preserve the existing native save directory. Change the Title label in `scenes/welcome.tscn` and the corresponding row in `localization/messages.csv`. Current key: `Relic Twins`, English: `Relic Twins`, Russian: `Парные реликвии`, Turkish: `Relic Twins`; other supported locales use `Relic Twins` until a localized name is chosen. `scripts/ui/locale.gd` applies the localized window/browser title. `tools/build_web.py` sets the initial HTML title. Then run the build command above and upload the new ZIP. Turkish includes a complete in-game catalog and localized cover.
 
 ## Development-only level designer
 

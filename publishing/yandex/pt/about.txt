@@ -1,4 +1,4 @@
-Uma jogada pode mudar todo o tabuleiro. Em Encontre o Par, deslize peças iguais para combiná-las e elimine os alvos de cada quebra-cabeça.
+Uma jogada pode mudar todo o tabuleiro. Em Relic Twins, deslize peças iguais para combiná-las e elimine os alvos de cada quebra-cabeça.
 
 Explore mundos coloridos, de templos no deserto e portais de gelo a vulcões e ilhas no céu. Use tubos, teletransportes, chaves, cadeados e bombas. Observe como a gravidade afeta sua próxima jogada.
 

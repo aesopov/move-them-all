@@ -104,7 +104,7 @@
         error = e.message === 'account_changed' ? 'account_changed' : 'unavailable';
         clearTimeout(retry);
         if (error !== 'account_changed') retry = setTimeout(() => api.refresh(), 30000);
-        console.warn('[Pair Up] Purchase operation deferred', e);
+        console.warn('[Relic Twins] Purchase operation deferred', e);
         return {ok: false, error};
       } finally { queued--; busy = queued > 0; publish(); }
     };

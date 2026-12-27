@@ -63,7 +63,7 @@
       await bounded(window.PairUpStorage.write(player, {[KEY]: JSON.parse(JSON.stringify(state))}));
     } catch (error) {
       dirty = true;
-      console.warn('[Pair Up] Cloud save deferred', error);
+      console.warn('[Relic Twins] Cloud save deferred', error);
     } finally {
       saving = false;
       if (dirty) scheduleSave(15000);
@@ -90,7 +90,7 @@
       publish();
       scheduleSave();
     } catch (error) {
-      console.warn('[Pair Up] Cloud progress unavailable; keeping local progress', error);
+      console.warn('[Relic Twins] Cloud progress unavailable; keeping local progress', error);
       clearTimeout(retry);
       retry = setTimeout(connect, 30000);
     } finally { connecting = false; }

@@ -1,4 +1,4 @@
-Ein Zug kann das ganze Spielfeld verändern. Schiebe in Pair Up gleiche Spielsteine zusammen und entferne alle Zielsteine, um jedes Rätsel zu lösen.
+Ein Zug kann das ganze Spielfeld verändern. Schiebe in Relic Twins gleiche Spielsteine zusammen und entferne alle Zielsteine, um jedes Rätsel zu lösen.
 
 Entdecke bunte Welten: Wüstentempel, Eisportale, Vulkane und schwebende Inseln. Nutze Rohre, Teleporter, Schlüssel, Schlösser und Bomben. Überlege, wie die Schwerkraft deinen nächsten Zug beeinflusst.
 

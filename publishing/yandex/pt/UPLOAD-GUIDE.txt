@@ -1,4 +1,4 @@
-Portuguese (Brazil) listing: Encontre o Par
+Portuguese (Brazil) listing: Relic Twins
 Use title, seo, about, short and how text files in the Portuguese draft.
 Icon: icon-512.png (shared, no text)
 Cover: cover-800x470.png
